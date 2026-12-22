@@ -1,0 +1,48 @@
+// 형변환
+/*
+    형변환 : 변수 혹은 상수 타입을 다른 타입으로 변환하는 것.
+    기본형에서 boolean을 제외한 나머지 타입들은 서로 형변환이 가능하다.
+
+    암시적(자동) 형변환과 명시적(강제) 형변환이 있다.
+    - 암시적 형변환 : 더 작은 자료형이 더 큰 자료형으로 변환할 때 자동으로 이루어진다.
+    - 명시적 형변환 : 더 큰 자료형을 더 작은 자료형으로 변환할 때 명시적으로 해야 한다. (데이터 손실이 일어날 수 있음)
+ */
+
+public class D_casting {
+    public static void main(String[] args) {
+
+        // 명시적 형변환
+        double d = 3.14;
+        System.out.println(d);
+        int score = (int) d;
+        System.out.println(score);
+
+        // int -> char
+        int n = 65;
+        System.out.println(n);
+        char c = (char) n;
+        System.out.println(c);
+
+        // char -> int(암시적 형변환)
+        char c2 = 'A';
+        System.out.println(c2);
+        int n2 = c2;
+        System.out.println(n2);
+
+        // float -> int
+        float f1 = 2.661f;
+        System.out.println(f1);
+        int n3 = (int) f1;
+        System.out.println(n3);
+
+        // int -> float
+        int n4 = 3;
+        System.out.println(n4);
+        float f3 = n4;
+        System.out.println(f3);
+
+
+
+
+    }
+}

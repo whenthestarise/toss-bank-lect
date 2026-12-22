@@ -23,10 +23,102 @@
         자료형은 크게 '기본형'과 '참조형' 두 가지로 나눌 수 있는데, 기본적 변수는 실제 값(data)을 저장하는 반면, 참조형 변수는 어떤 값이 저장되어 있는 주소를 값으로 갖는다.
         기본형: 논리형(boolean), 문자형(char), 정수형(byte, short, int, log), 실수형(float, double)
         참조형: 객체의 주소를 저장한다. 기본형을 제외한 나머지 타입(String, new...)
-
  */
-public class B_variable_method {
-    public static void main(String[] args) {
 
+// 기본형
+/*
+    1. 논리형 : boolean
+        - true와 false 중 하나를 값으로 가지며, 조건식과 논리적 계산에 사용된다.
+        - 크기 : 1byte
+        - 범위 : X
+    2. 문자형 : char
+        - 크기 : 2byte
+        - 범위 : 0 ~ 65,535
+    3. 정수형 : byte, short, int, long
+        - 정수를 저장하는데 사용한다.
+        - byte는 이진데이터를 다룰 때, short는 C언어와의 화환을 위해 추가되었다.
+        - 크기 : byte(1byte - 8bit), short(2byte), int(4byte), long(8byte)
+        - 범위 : byte(-128 ~ 127), short(-32,768 ~ 32,767), int(-2,147,483,648 ~ 2,147,483,647), long(-9,223,372,036,854,775,808 ~ 9,223,372,036,854,775,807)
+    4. 실수형 : float, double
+        - 실수를 저장하는 데 사용된다.
+        - 크기 : float(4byte), double(8byte)수
+        - 범위 : float(1.4E-45 ~ 3.4028235E38 (정밀도 약 6~7자리)), double(4.9E-324 ~ 1.7976931348623157E308)
+
+    !! 상수(Constant) : 변수와 마찬가지로 '값을 저장할 수 있는 공간'이지만, 변수와 달리 한번 값을 저장하면 다른 값으로 변경할 수 없다.
+    !! 변수 타입 앞에 'final'을 붙여주면 된다.
+ */
+
+// 비트(bit)와 바이트(byte)
+/*
+    한 자리의 2진수를 '비트'라고 하며, 1비트는 컴퓨터가 값을 저장할 수 있는 최소단위다.
+    1비트 8개를 묶어서 '바이트'라는 단위로 정해서 데이터 기본 단위로 사용한다.
+ */
+
+// 워드(word)
+/*
+    CPU가 한 번에 처리할 수 있는 데이터의 크기를 의미한다.
+    32비트 CPU에서 1워드는 4바이트, 64비트 CPU에서 1워드는 8바이트이다.
+ */
+
+// n비트로 2^n개의 값을 표현할 수 있다. (1 bit : 2개, 2 bit : 4개, 3 bit : 8개 ...)
+
+public class B_variable_method {
+
+    // Function
+    /*
+        - Function : 프로그래밍에서 특정 작업을 수행하기 위해 작성된 코드의 묶음
+        - 선언
+            1. 함수 선언 : 함수의 이름과 특성을 정의하는 부분
+            2. 매개 변수(parameter) : 매개변수는 함수가 작업을 수행하는 데 필요한 입력값을 전달받는 부분
+            3. 반환 타입 : 함수가 어떤 값을 반환할지를 정의하는 부분
+     */
+
+    public static void exam1() {
+        // 수행할 내용
+        byte myByte = 127;
+        System.out.println("myByte : " + myByte);
+
+        short myShort = 32767;
+        System.out.println("myShort : " + myShort);
+
+        int age = 20;
+        System.out.println("age : " + age);
+
+        int num1 = 100;
+        System.out.println("num1 : " + num1);
+
+        num1 = 200;
+        System.out.println("num1 : " + num1);
+
+        num1 = 200 + 300;
+        System.out.println("num1 : " + num1);
+
+        long myLong = 1234567890123456789L; // long type을 쓸 때는 뒤에 L을 붙여줘야 함
+        System.out.println("myLong : " + myLong);
+
+        char myChar = 'a';
+        System.out.println("myChar : " + myChar);
+        myChar = 38;
+        System.out.println("myChar : " + myChar); // 결과 : & (ASCII code - 16진법)
+
+        boolean myBoolean = true;
+        System.out.println("myBoolean : " + myBoolean);
+        myBoolean = false;
+        System.out.println("myBoolean : " + myBoolean);
+
+        // 상수
+        final float PI = 3.14f; // float 쓸 때에는 f를 붙여주어야 함
+        System.out.println("PI : " + PI);
+        final double D_PI = 3.1415926535;
+        System.out.println("D_PI : " + D_PI);
+
+        // 문자열
+        String str = "Hello world!";
+        System.out.println("str : " + str);
+    }
+
+    public static void main(String[] args) {
+        // 함수 호출
+        exam1();
     }
 }
