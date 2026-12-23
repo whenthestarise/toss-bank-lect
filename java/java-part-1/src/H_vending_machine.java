@@ -46,7 +46,7 @@ public class H_vending_machine {
             printMenu(totalMoney);
 
             int choice = getChoice();
-            int result = -1;
+            int result;
 
             switch (choice) {
                 case 1:
