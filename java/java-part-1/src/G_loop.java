@@ -3,6 +3,8 @@
 // 어떤 작업이 반복적으로 수행되도록 할 때 사용된다.
 
 
+import java.util.Scanner;
+
 public class G_loop {
 /*
     /* for문
@@ -175,9 +177,85 @@ public class G_loop {
         }
     }
 
+    // 변형
+    public static void exam12() {
+        int i = 3;
+        while (true) {
+            if (i == 0) break;
+            System.out.println(i--);
+        }
+    }
+
+    public static void exam13() {
+        int i = 10;
+        while (--i > 0) {
+            System.out.println(i);
+        }
+        System.out.println("====");
+        i = 10;
+        while (i-- > 0) {
+            System.out.println(i);
+        }
+    }
+
+    // 무한루프 : while( true )
+    // 요구사항 : 사용자로부터 정수값을 입력받아, 합계를 내도록 구현하세요.
+    // ex) 사용자가 10을 입력했음 -> 10 + 9 + ... + 1 의 결과가 나오도록 해야 함.
+    // 다시 정수값을 입력받아 합계를 낸다. 단, 사용자가 0을 입력하면 종료한다.
+
+    public static void practice6() {
+
+        Scanner sc = new Scanner(System.in);
+
+        while (true) {
+            System.out.println("합을 구할 정수를 입력해주세요. (종료 : 0)");
+            int i = sc.nextInt();
+
+            // 0을 누르면 탈출
+            if (i == 0) break;
+
+            int sum = 0;
+            for (int j = 1; j <= i; j++) {
+                sum += j;
+            }
+            System.out.println("결과 : " + sum);
+        }
+    }
+
+    // 원하는 구구단의 단을 입력하면 출력, 0을 입력하면 종료
+    public static void practice7() {
+
+        Scanner sc = new Scanner(System.in);
+
+        while (true) {
+            System.out.println("원하는 구구단의 단을 입력하세요. (0을 누르면 종료)");
+            int i = sc.nextInt();
+
+            if (i == 0) break;
+
+            for (int j = 1; j <= 9; j++) {
+                System.out.printf("%d * %d = %d\n", i, j, i * j);
+            }
+        }
+    }
+
+
+    // 짝수인 경우만 출력, 1부터 10까지(while문 사용)
+    public static void practice8() {
+        int i = 1;
+        while (i <= 10) {
+            if (i % 2 == 0) {
+                System.out.println(i);
+            }
+            i++;
+        }
+    }
+
+    // do - while문
+
 
     public static void main(String[] args) {
-        practice5();
+        practice8();
     }
 }
 
