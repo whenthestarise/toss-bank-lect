@@ -34,18 +34,80 @@ public class G_loop {
 
     // 구구단 : 2단 ~ 9단까지 출력
     public static void practice1() {
+
+        System.out.println("=== 구구단 출력 ===");
         for (int i = 2; i < 10; i++) {
+            System.out.println("=== " + i + "단 ===");
             for (int j = 1; j < 10; j++) {
-                System.out.printf("%d * %d = %d\n", i, j, i*j);
+                System.out.printf("%d * %d = %d\n", i, j, i * j);
             }
         }
     }
 
+    // continue : 1 ~ 100까지 짝수만 출력
+    public static void exam4() {
+
+        for (int i = 1; i <= 100; i++) {
+            if (i % 2 != 0) continue;
+
+
+            System.out.println(i);
+        }
+
+    }
+
+    // 홀수만 출력
+    public static void practice2() {
+        for (int i = 1; i <= 100; i++) {
+            if (i % 2 != 1) continue;
+            System.out.println(i);
+        }
+    }
+
+    // break : 1 ~ 100까지 올라가다 30에서 멈춘다.
+    public static void exam5() {
+        for (int j = 1; j <= 100; j++) {
+            if (j == 30) break;
+            System.out.println(j);
+        }
+    }
+
+
+    // 삼중루프
+    public static void exam6() {
+        for (int i = 0; i < 3; i++) {
+            System.out.println("첫 번째 루프 : " + i);
+            for (int j = 0; j < 3; j++) {
+                System.out.println("두 번째 루프 : " + j);
+                for (int k = 0; k < 3; k++) {
+                    System.out.println("세 번째 루프 : " + k);
+                }
+            }
+        }
+    }
+
+    // 변형
+    public static void exam7() {
+
+        int i = 0;
+        /*
+        for (; i < 3; i++) {
+            System.out.println(i);
+        }
+        */
+        for (; i < 3; ) {
+            System.out.println(i++);
+        }
+
+    }
+
+    public static void exam8() {
+        
+    }
+
+
     public static void main(String[] args) {
-        exam1();
-        exam2();
-        exam3();
-        practice1();
+        exam7();
     }
 }
 
